@@ -1,10 +1,10 @@
 {
     "name": {
-        "ar": "رائد",
-        "en": "Theme Raed"
+        "ar": "تجوري الطيب",
+        "en": "Tojri Al-Teeb"
     },
-    "repository": "https://github.com/SallaApp/theme-raed",
-    "author_email": "support@salla.sa",
+    "repository": "https://github.com/rhdzwc8zfy-bit/tojri-al-teeb-theme",
+    "author_email": "wowftw29@gmail.com",
     "features": [
         "mega-menu",
         "fonts",

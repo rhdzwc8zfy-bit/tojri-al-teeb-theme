@@ -1,0 +1,386 @@
+.tojri-theme {
+  --tojri-ink: #130d09;
+  --tojri-coffee: #2a1a12;
+  --tojri-olive: #3f4a2b;
+  --tojri-gold: #c8a46a;
+  --tojri-gold-soft: #ead1a0;
+  --tojri-cream: #f1e7d6;
+  --tojri-sand: #fffaf2;
+  --tojri-line: rgba(200, 164, 106, 0.2);
+  background:
+    radial-gradient(circle at top right, rgba(200, 164, 106, 0.09), transparent 24%),
+    linear-gradient(180deg, #110b08 0%, #1a120d 24%, #f5ecdf 24%, #f5ecdf 100%);
+}
+
+.tojri-theme .top-navbar {
+  @apply py-2;
+  background: linear-gradient(90deg, #102114, #1a2b1d, #102114);
+  color: var(--tojri-gold-soft);
+
+  .s-search-input {
+    @apply text-white border-none;
+    background: rgba(255, 255, 255, 0.08);
+  }
+}
+
+.tojri-theme .store-header {
+  @apply sticky top-0 z-30;
+  backdrop-filter: blur(16px);
+}
+
+.tojri-announcement {
+  @apply text-center text-sm py-2 px-4;
+  background: linear-gradient(90deg, #0d1d11, #162718 50%, #0d1d11);
+  color: var(--tojri-gold-soft);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tojri-theme .main-nav-container {
+  color: var(--tojri-cream);
+  background: rgba(15, 10, 8, 0.88) !important;
+
+  .inner,
+  .sub-menu {
+    background: transparent !important;
+  }
+
+  &.fixed-pinned .inner,
+  &.fixed-header .inner {
+    background: rgba(15, 10, 8, 0.95);
+  }
+}
+
+.tojri-theme .navbar-brand {
+  @apply gap-3;
+
+  img {
+    @apply max-h-14 max-w-[180px];
+  }
+}
+
+.tojri-theme .tojri-brand-copy {
+  @apply hidden md:flex flex-col leading-none;
+
+  strong {
+    font-size: 1.35rem;
+    color: var(--tojri-gold-soft);
+  }
+
+  span {
+    @apply uppercase tracking-[0.22em] text-xs mt-1;
+    color: rgba(241, 231, 214, 0.72);
+  }
+}
+
+.tojri-theme .main-menu > li > a,
+.tojri-theme .s-user-menu-trigger,
+.tojri-theme .s-cart-summary-total {
+  color: var(--tojri-cream) !important;
+}
+
+.tojri-theme .header-btn__icon {
+  color: var(--tojri-cream);
+  border-color: rgba(200, 164, 106, 0.28);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.tojri-hero {
+  @apply relative overflow-hidden text-white;
+  padding: 3rem 0 2rem;
+
+  @media (min-width: 1024px) {
+    padding: 4rem 0 2.5rem;
+  }
+}
+
+.tojri-hero__grid {
+  @apply grid gap-6 items-center;
+
+  @media (min-width: 1024px) {
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 0.9fr);
+  }
+}
+
+.tojri-hero__content {
+  @apply relative z-[1];
+  max-width: 40rem;
+}
+
+.tojri-pill {
+  @apply inline-flex items-center rounded-full px-4 py-2 text-sm;
+  border: 1px solid rgba(200, 164, 106, 0.32);
+  color: var(--tojri-gold-soft);
+  background: rgba(20, 12, 9, 0.45);
+}
+
+.tojri-hero__title,
+.tojri-section-heading,
+.tojri-story__title,
+.tojri-gift-banner__title {
+  @apply leading-tight;
+  font-size: clamp(2.4rem, 6vw, 4.75rem);
+  color: var(--tojri-gold-soft);
+}
+
+.tojri-hero__text {
+  @apply text-base md:text-lg mt-5 mb-7 leading-8;
+  color: rgba(241, 231, 214, 0.9);
+}
+
+.tojri-button-row {
+  @apply flex flex-wrap gap-4;
+}
+
+.tojri-button {
+  @apply inline-flex items-center justify-center rounded-xl px-6 min-h-[50px] transition;
+  border: 1px solid transparent;
+}
+
+.tojri-button:hover {
+  transform: translateY(-2px);
+}
+
+.tojri-button--primary {
+  color: #27170e;
+  background: linear-gradient(135deg, #f4d79d, var(--tojri-gold));
+  box-shadow: 0 18px 40px rgba(200, 164, 106, 0.18);
+}
+
+.tojri-button--ghost {
+  color: var(--tojri-cream);
+  border-color: rgba(200, 164, 106, 0.34);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.tojri-hero__features {
+  @apply grid gap-3 mt-8;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.tojri-feature {
+  @apply rounded-2xl p-4 text-center;
+  border: 1px solid rgba(200, 164, 106, 0.18);
+  background: rgba(18, 12, 9, 0.42);
+
+  strong {
+    @apply block mb-1;
+    color: var(--tojri-gold-soft);
+  }
+
+  span {
+    color: rgba(241, 231, 214, 0.76);
+  }
+}
+
+.tojri-hero__visual {
+  @apply relative min-h-[420px] rounded-[28px] overflow-hidden;
+  border: 1px solid rgba(200, 164, 106, 0.18);
+  box-shadow: 0 30px 80px rgba(9, 6, 4, 0.42);
+  background-color: #1b140f;
+  background-position: center top;
+  background-size: cover;
+}
+
+.tojri-hero__overlay {
+  @apply absolute inset-0;
+  background: linear-gradient(180deg, rgba(10, 6, 4, 0.1), rgba(10, 6, 4, 0.72));
+}
+
+.tojri-hero__badge {
+  @apply absolute left-5 right-5 md:left-6 md:right-auto bottom-5 md:max-w-[20rem] rounded-2xl p-4;
+  background: rgba(17, 12, 9, 0.84);
+  border: 1px solid rgba(200, 164, 106, 0.22);
+
+  strong {
+    @apply block mb-1;
+    color: var(--tojri-gold-soft);
+  }
+}
+
+.tojri-surface {
+  @apply relative py-10 md:py-14;
+  color: var(--tojri-coffee);
+}
+
+.tojri-heading-row {
+  @apply flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-5;
+}
+
+.tojri-section-heading {
+  @apply m-0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--tojri-coffee);
+}
+
+.tojri-section-link {
+  @apply font-semibold;
+  color: var(--tojri-coffee);
+}
+
+.tojri-category-grid {
+  @apply grid gap-4;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (min-width: 1200px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.tojri-category-card {
+  @apply relative rounded-[24px] overflow-hidden min-h-[250px] p-6 flex items-end;
+  color: white;
+  border: 1px solid rgba(42, 26, 18, 0.08);
+  box-shadow: 0 20px 40px rgba(28, 18, 12, 0.08);
+  background-color: #20150f;
+  background-size: cover;
+  background-position: center;
+
+  &::after {
+    content: "";
+    @apply absolute inset-0;
+    background: linear-gradient(180deg, rgba(10, 6, 4, 0.12), rgba(10, 6, 4, 0.72));
+  }
+
+  > div {
+    @apply relative z-[1];
+  }
+
+  h3 {
+    @apply text-3xl mb-2;
+    color: var(--tojri-sand);
+  }
+
+  p {
+    @apply mb-0;
+    color: rgba(255, 250, 242, 0.85);
+  }
+}
+
+.tojri-gift-banner {
+  @apply grid gap-6 rounded-[28px] p-6 md:p-8 overflow-hidden;
+  background:
+    linear-gradient(90deg, rgba(16, 25, 16, 0.92), rgba(39, 25, 16, 0.68)),
+    #1a120d;
+  color: var(--tojri-cream);
+  box-shadow: 0 20px 40px rgba(28, 18, 12, 0.1);
+
+  @media (min-width: 1024px) {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.85fr);
+  }
+}
+
+.tojri-gift-banner__title {
+  @apply m-0;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.tojri-gift-banner__text {
+  @apply mt-4 mb-6 leading-8;
+}
+
+.tojri-gift-banner__visual {
+  @apply rounded-3xl min-h-[240px];
+  background-size: cover;
+  background-position: center;
+  box-shadow: inset 0 0 0 1px rgba(200, 164, 106, 0.18);
+}
+
+.tojri-story {
+  @apply grid gap-6 rounded-[28px] p-4 md:p-6;
+  background: rgba(255, 252, 247, 0.95);
+  box-shadow: 0 20px 40px rgba(28, 18, 12, 0.08);
+
+  @media (min-width: 1024px) {
+    grid-template-columns: minmax(280px, 0.9fr) minmax(0, 1fr);
+  }
+}
+
+.tojri-story__visual {
+  @apply rounded-3xl min-h-[320px];
+  background-size: cover;
+  background-position: center;
+}
+
+.tojri-story__title {
+  @apply m-0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--tojri-coffee);
+}
+
+.tojri-story__text {
+  @apply mt-4 leading-8;
+  color: rgba(42, 26, 18, 0.84);
+}
+
+.tojri-story__stats {
+  @apply grid gap-3 mt-6;
+
+  @media (min-width: 640px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.tojri-stat {
+  @apply rounded-2xl p-4;
+  background: linear-gradient(180deg, rgba(241, 231, 214, 0.55), rgba(241, 231, 214, 0.9));
+  border: 1px solid rgba(42, 26, 18, 0.08);
+
+  strong {
+    @apply block text-xl mb-1;
+    color: var(--tojri-olive);
+  }
+}
+
+.tojri-home-feed {
+  @apply pt-2;
+}
+
+.tojri-theme .store-footer {
+  margin-top: 4rem;
+  color: var(--tojri-cream);
+  background: linear-gradient(180deg, #17100c 0%, #0f0a08 100%);
+
+  .store-footer__inner {
+    background:
+      radial-gradient(circle at top left, rgba(200, 164, 106, 0.1), transparent 20%),
+      linear-gradient(180deg, #17100c 0%, #0f0a08 100%);
+    border-color: rgba(200, 164, 106, 0.14);
+  }
+
+  h3,
+  a,
+  p,
+  .contact-social,
+  .copyright-text p {
+    color: inherit;
+  }
+}
+
+.tojri-footer-brand {
+  @apply flex items-center gap-3 mb-4;
+
+  img {
+    @apply w-16 h-16 object-contain;
+  }
+
+  strong {
+    @apply block text-2xl;
+    color: var(--tojri-gold-soft);
+  }
+
+  span {
+    @apply uppercase tracking-[0.2em] text-xs;
+    color: rgba(241, 231, 214, 0.68);
+  }
+}
+
+.tojri-footer-copy {
+  @apply max-w-sm leading-7 mb-6;
+  color: rgba(241, 231, 214, 0.82);
+}

@@ -6,6 +6,8 @@
 | cart.total       | string  | Formatted total ex: "١٠٠ ر.س"   |
 #}
 {% set important_links = theme.settings.get('important_links') %}
+{% set fallback_logo = 'images/tajwri_altib_logo_transparent.png' | cdn %}
+<div class="tojri-announcement">{{ trans('tojri.announcement') }}</div>
 <header class="store-header">
   {# Top Nav #}
   <div class="top-navbar">
@@ -51,7 +53,11 @@
                         <i class="sicon-menu text-primary text-2xl"></i>
                       </a>
                       <a class="navbar-brand" href="{{ store.url }}">
-                          <img fetchpriority="high" width="100%" height="100%" loading="eager" src="{{ store.logo|cdn(175) }}" alt="{{ store.name }} logo">
+                          <img fetchpriority="high" width="100%" height="100%" loading="eager" src="{{ store.logo ? store.logo|cdn(175) : fallback_logo }}" alt="{{ store.name }} logo">
+                          <span class="tojri-brand-copy">
+                            <strong>{{ store.name }}</strong>
+                            <span>{{ trans('tojri.eyebrow') }}</span>
+                          </span>
                           {% if is_page('index') %}
                             <h1 class="sr-only">{{ store.name }}</h1>
                           {% else %}

@@ -7,7 +7,129 @@
 #}
 {% extends "layouts.master" %}
 {% block content %}
-    {% component home %}
+    <section class="tojri-hero">
+        <div class="container tojri-hero__grid">
+            <div class="tojri-hero__content">
+                <span class="tojri-pill">{{ trans('tojri.eyebrow') }}</span>
+                <h1 class="tojri-hero__title">{{ trans('tojri.hero_title') }}</h1>
+                <p class="tojri-hero__text">{{ trans('tojri.hero_subtitle') }}</p>
+                <div class="tojri-button-row">
+                    <a class="tojri-button tojri-button--primary" href="{{ link('/products') }}">{{ trans('tojri.shop_now') }}</a>
+                    <a class="tojri-button tojri-button--ghost" href="#tojri-story">{{ trans('tojri.explore_gifts') }}</a>
+                </div>
+
+                <div class="tojri-hero__features">
+                    <div class="tojri-feature">
+                        <strong>{{ trans('tojri.quality') }}</strong>
+                        <span>{{ trans('tojri.quality_text') }}</span>
+                    </div>
+                    <div class="tojri-feature">
+                        <strong>{{ trans('tojri.delivery') }}</strong>
+                        <span>{{ trans('tojri.delivery_text') }}</span>
+                    </div>
+                    <div class="tojri-feature">
+                        <strong>{{ trans('tojri.packaging') }}</strong>
+                        <span>{{ trans('tojri.packaging_text') }}</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tojri-hero__visual" style="background-image:url('{{ 'images/luxurious_arabian_oud_boutique_website_design.png' | cdn }}')">
+                <div class="tojri-hero__overlay"></div>
+                <div class="tojri-hero__badge">
+                    <strong>{{ trans('tojri.gift_title') }}</strong>
+                    <span>{{ trans('tojri.gift_body') }}</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tojri-surface">
+        <div class="container">
+            <div class="tojri-heading-row">
+                <h2 class="tojri-section-heading">{{ trans('tojri.categories_title') }}</h2>
+                <a class="tojri-section-link" href="{{ link('/products') }}">{{ trans('tojri.browse_collections') }}</a>
+            </div>
+
+            <div class="tojri-category-grid">
+                <a class="tojri-category-card" href="{{ link('/products') }}" style="background-image:url('{{ 'images/tajwri_altib_hero_banner.png' | cdn }}')">
+                    <div>
+                        <h3>{{ trans('tojri.oud_oil') }}</h3>
+                        <p>{{ trans('tojri.oud_oil_text') }}</p>
+                    </div>
+                </a>
+                <a class="tojri-category-card" href="{{ link('/products') }}" style="background-image:url('{{ 'images/luxurious_arabian_oud_boutique_website_design.png' | cdn }}')">
+                    <div>
+                        <h3>{{ trans('tojri.oud_chips') }}</h3>
+                        <p>{{ trans('tojri.oud_chips_text') }}</p>
+                    </div>
+                </a>
+                <a class="tojri-category-card" href="{{ link('/products') }}" style="background-image:url('{{ 'images/tajwri_altib_logo_full_transparent.png' | cdn }}'), linear-gradient(135deg, #1f2917, #342217); background-size: 160px, cover; background-repeat: no-repeat, no-repeat; background-position: center 58%, center;">
+                    <div>
+                        <h3>{{ trans('tojri.bukhoor') }}</h3>
+                        <p>{{ trans('tojri.bukhoor_text') }}</p>
+                    </div>
+                </a>
+                <a class="tojri-category-card" href="{{ link('/products') }}" style="background-image:url('{{ 'images/tajwri_altib_icon_1024.png' | cdn }}'), linear-gradient(135deg, #2c211a, #3f4a2b); background-size: 138px, cover; background-repeat: no-repeat, no-repeat; background-position: center 52%, center;">
+                    <div>
+                        <h3>{{ trans('tojri.gifts') }}</h3>
+                        <p>{{ trans('tojri.gifts_text') }}</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="tojri-surface pt-0">
+        <div class="container">
+            <div class="tojri-gift-banner">
+                <div>
+                    <h2 class="tojri-gift-banner__title">{{ trans('tojri.gift_title') }}</h2>
+                    <p class="tojri-gift-banner__text">{{ trans('tojri.gift_body') }}</p>
+                    <a class="tojri-button tojri-button--primary" href="{{ link('/products') }}">{{ trans('tojri.explore_gifts') }}</a>
+                </div>
+                <div class="tojri-gift-banner__visual" style="background-image:url('{{ 'images/tajwri_altib_hero_banner.png' | cdn }}')"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tojri-surface pt-0" id="tojri-story">
+        <div class="container">
+            <article class="tojri-story">
+                <div class="tojri-story__visual" style="background-image:url('{{ 'images/luxurious_arabian_oud_boutique_website_design.png' | cdn }}')"></div>
+                <div>
+                    <h2 class="tojri-story__title">{{ trans('tojri.story_title') }}</h2>
+                    <p class="tojri-story__text">{{ trans('tojri.story_body') }}</p>
+                    <div class="tojri-button-row mt-6">
+                        <a class="tojri-button tojri-button--primary" href="{{ link('/products') }}">{{ trans('tojri.learn_more') }}</a>
+                    </div>
+                    <div class="tojri-story__stats">
+                        <div class="tojri-stat">
+                            <strong>100%</strong>
+                            <span>{{ trans('tojri.natural') }}</span>
+                        </div>
+                        <div class="tojri-stat">
+                            <strong>24h</strong>
+                            <span>{{ trans('tojri.fast_ready') }}</span>
+                        </div>
+                        <div class="tojri-stat">
+                            <strong>RTL</strong>
+                            <span>{{ trans('tojri.rtl_ready') }}</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="tojri-surface pt-0">
+        <div class="container tojri-home-feed">
+            <div class="tojri-heading-row">
+                <h2 class="tojri-section-heading">{{ trans('tojri.curated_title') }}</h2>
+            </div>
+            {% component home %}
+        </div>
+    </section>
 {% endblock %}
 {% block scripts %}
     <script defer src="{{ 'home.js' | asset }}"></script>
